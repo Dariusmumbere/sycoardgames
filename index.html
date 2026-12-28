@@ -39,11 +39,17 @@ section{padding:80px 0}
 .belief{background:var(--deep);text-align:center}
 .belief h2{max-width:20ch;margin-inline:auto}.belief p{margin:auto}
 footer{padding:40px 0;font-size:15px}
+nav button{font:600 15px Montserrat,system-ui,sans-serif;color:var(--white);background:none;border:0;cursor:pointer}
+nav .support{background:var(--gold);color:var(--night);font-weight:800;padding:10px 20px;border-radius:12px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+dialog{margin:auto;width:min(90vw,400px);padding:34px;border:2px solid var(--lav);border-radius:24px;background:var(--slate);color:var(--white);text-align:center}
+dialog::backdrop{background:#000a}
+dialog h2{font-size:30px}dialog .btn{border:0;cursor:pointer;margin:24px 0 0;font:800 16px Montserrat,system-ui,sans-serif}
 </style>
 </head>
 <body>
 <header class="hero">
-  <nav class="wrap"><b>Sycoard Games</b><a href="#games">Games</a><a href="#story">Our story</a><a href="#future">What’s next</a></nav>
+  <nav class="wrap"><b>Sycoard Games</b><a href="#games">Games</a><a href="#story">Our story</a><a href="#future">What’s next</a><button class="soon" data-t="Shop">Shop</button><button class="soon" data-t="Online play">Online play</button><button class="soon" data-t="Tournaments">Tournaments</button><button class="soon" data-t="News">News</button><button class="soon support" data-t="Support">Support</button></nav>
   <div class="wrap body">
     <div class="pieces" aria-hidden="true"><i style="background:#2b7de9"></i><i style="background:#e0292e"></i><i style="background:#1e9e4a"></i><i style="background:#f39419"></i></div>
     <h1>Created in Uganda. Designed for the world.</h1>
@@ -77,5 +83,9 @@ footer{padding:40px 0;font-size:15px}
 </section>
 </main>
 <footer class="wrap">Sycoard Games. Creating original games in Uganda for the global market.</footer>
+<dialog id="soon" aria-labelledby="t"><h2 id="t"></h2><p>Coming soon. This page is under development.</p><form method="dialog"><button class="btn">Close</button></form></dialog>
+<script>
+document.querySelectorAll('.soon').forEach(b=>b.onclick=()=>{document.getElementById('t').textContent=b.dataset.t;document.getElementById('soon').showModal()})
+</script>
 </body>
 </html>
