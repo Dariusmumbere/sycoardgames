@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sycoard Games | Original games created in Uganda</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--night:#12141d;--slate:#262a3b;--lav:#b8a9ee;--deep:#5d47b6;--gold:#f5a91a;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--white);font:400 17px/1.65 Montserrat,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding-top:20px;padding-bottom:20px}
+nav b{margin-right:auto;font-weight:900;font-size:20px}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+h1{font-size:clamp(40px,8vw,88px);line-height:1.03;font-weight:900;letter-spacing:-.03em;max-width:12ch}
+h2{font-size:clamp(28px,4.5vw,44px);line-height:1.15;font-weight:800;margin-bottom:20px}
+h3{font-size:36px;font-weight:900}
+p{max-width:62ch}
+.hero{background:radial-gradient(90% 90% at 85% 0,#7d6fb8,var(--slate) 45%,var(--night) 80%)}
+.hero .body{padding-top:70px;padding-bottom:90px}
+.hero p{margin:26px 0 32px;font-size:19px}
+.pieces{display:flex;gap:12px;margin-bottom:28px}
+.pieces i{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 -5px 0 #0004}
+.btn{display:inline-block;padding:14px 24px;border-radius:12px;background:var(--lav);color:var(--night);font-weight:800;text-decoration:none;margin:0 10px 10px 0}
+.btn.line{background:none;color:var(--white);border:2px solid var(--lav)}
+section{padding:80px 0}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:30px}
+.game{padding:34px;border-radius:24px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.sy{background:linear-gradient(150deg,var(--deep),var(--slate))}
+.rk{background:var(--gold);color:var(--night)}
+.game .btn{margin-top:auto}.rk .btn{background:var(--night);color:var(--white)}
+.story{background:var(--white);color:var(--night)}
+.story p{margin-bottom:18px}
+.next{columns:2 260px;list-style:none;margin-top:24px}
+.next li{padding:14px 0;border-top:1px solid #fff3;break-inside:avoid}
+.belief{background:var(--deep);text-align:center}
+.belief h2{max-width:20ch;margin-inline:auto}.belief p{margin:auto}
+footer{padding:40px 0;font-size:15px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav class="wrap"><b>Sycoard Games</b><a href="#games">Games</a><a href="#story">Our story</a><a href="#future">What’s next</a></nav>
+  <div class="wrap body">
+    <div class="pieces" aria-hidden="true"><i style="background:#2b7de9"></i><i style="background:#e0292e"></i><i style="background:#1e9e4a"></i><i style="background:#f39419"></i></div>
+    <h1>Created in Uganda. Designed for the world.</h1>
+    <p>Original games that test how you think, plan and decide, and bring people together around healthy competition.</p>
+    <a class="btn" href="#games">Explore our games</a><a class="btn line" href="#story">Read our story</a>
+  </div>
+</header>
+<main>
+<section id="games" class="wrap">
+  <h2>Choose your challenge</h2>
+  <div class="games">
+    <article class="game sy"><h3>Sycoard</h3><p>A two-player strategy board game of positioning and critical thinking. You win by controlling and dominating positions, not by eliminating your opponent.</p><a class="btn" href="sycoard.html">Play Sycoard</a></article>
+    <article class="game rk"><h3>Rankco</h3><p>A competitive family game that mixes luck with strategy, decision-making, and managing your resources and risks.</p><a class="btn" href="rankco.html">Play Rankco</a></article>
+  </div>
+</section>
+<section id="story" class="story">
+  <div class="wrap">
+    <h2>It started with football played in the mind</h2>
+    <p>Founder Magode Godfrey’s interest in football, and in playing the game mentally, grew into a deeper curiosity: how do people make decisions, anticipate challenges and compete?</p>
+    <p>He had no abundant resources, established connections or ready-made team. When told he could not achieve much, he turned that doubt into motivation.</p>
+    <p>For more than two years he learned, designed, tested and refined, until Sycoard took shape. It became the foundation of a Ugandan company building original games.</p>
+  </div>
+</section>
+<section id="future" class="wrap">
+  <h2>Beyond the board</h2>
+  <p>Our vision is to become a leading African company for creating and publishing original games. Here is where we want to go.</p>
+  <ul class="next"><li>Digital versions of our games</li><li>Online play</li><li>Games for learning</li><li>Partnerships and licensing</li></ul>
+</section>
+<section class="belief">
+  <div class="wrap"><h2>Africa can be a source of the world’s games</h2><p>Not only a market for games made elsewhere, but a home of original ideas and globally competitive play.</p></div>
+</section>
+</main>
+<footer class="wrap">Sycoard Games. Creating original games in Uganda for the global market.</footer>
+</body>
+</html>
