@@ -1,0 +1,343 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy | Sycoard Games</title><link rel="icon" href="logo.png"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Orbitron:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--night:#12141d;--slate:#262a3b;--lav:#b8a9ee;--deep:#5d47b6;--gold:#f5a91a;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--white);font:400 17px/1.65 Montserrat,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;padding-top:20px;padding-bottom:20px}
+nav b{margin-right:auto;font-weight:900;font-size:20px}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+h1{font-size:clamp(40px,8vw,88px);line-height:1.03;font-weight:900;letter-spacing:-.03em;max-width:12ch}
+h2{font-size:clamp(28px,4.5vw,44px);line-height:1.15;font-weight:800;margin-bottom:20px}
+h3{font-size:36px;font-weight:900}
+p{max-width:62ch}
+.hero{background:radial-gradient(90% 90% at 85% 0,#7d6fb8,var(--slate) 45%,var(--night) 80%)}
+.hero .body{padding-top:70px;padding-bottom:90px}
+.hero p{margin:26px 0 32px;font-size:19px}
+.pieces{display:flex;gap:12px;margin-bottom:28px}
+.pieces i{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 -5px 0 #0004}
+.btn{display:inline-block;padding:14px 24px;border-radius:12px;background:var(--lav);color:var(--night);font-weight:800;text-decoration:none;margin:0 10px 10px 0}
+.btn.line{background:none;color:var(--white);border:2px solid var(--lav)}
+section{padding:80px 0}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:30px}
+.game{padding:34px;border-radius:24px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.sy{background:linear-gradient(150deg,var(--deep),var(--slate))}
+.rk{background:var(--gold);color:var(--night)}
+.game .btn{margin-top:auto}.rk .btn{background:var(--night);color:var(--white)}
+.story{background:var(--white);color:var(--night)}
+.story p{margin-bottom:18px}
+.next{columns:2 260px;list-style:none;margin-top:24px}
+.next li{padding:14px 0;border-top:1px solid #fff3;break-inside:avoid}
+.belief{background:var(--deep);text-align:center}
+.belief h2{max-width:20ch;margin-inline:auto}.belief p{margin:auto}
+footer{padding:40px 0;font-size:15px}
+nav button{font:600 15px Montserrat,system-ui,sans-serif;color:var(--white);background:none;border:0;cursor:pointer}
+nav .support{background:var(--gold);color:var(--night);font-weight:800;padding:10px 20px;border-radius:12px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+dialog{margin:auto;width:min(90vw,400px);padding:34px;border:2px solid var(--lav);border-radius:24px;background:var(--slate);color:var(--white);text-align:center}
+dialog::backdrop{background:#000a}
+dialog h2{font-size:30px}dialog .btn{border:0;cursor:pointer;margin:24px 0 0;font:800 16px Montserrat,system-ui,sans-serif}
+.hero{overflow:hidden}
+.hero .body{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px)}
+.stage{position:relative;aspect-ratio:1;display:grid;place-items:center;perspective:1700px}
+.ring{position:absolute;inset:0;border:5px dotted #b8a9ee88;border-radius:50%;animation:spin 90s linear infinite}
+.board{width:62%;transform-style:preserve-3d;transform:rotateX(52deg) rotateZ(-45deg);animation:drift 13s ease-in-out infinite alternate}
+.board img{display:block;width:100%;filter:drop-shadow(0 25px 30px #000a)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{from{transform:rotateX(49deg) rotateZ(-50deg)}to{transform:rotateX(55deg) rotateZ(-39deg)}}
+@media(max-width:800px){.hero .body{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ring,.board{animation:none}}
+h1,h3,nav b,.belief h2{font-family:Orbitron,Montserrat,sans-serif}
+h1{font-size:clamp(32px,4.8vw,58px);line-height:1.18;letter-spacing:0;background:linear-gradient(120deg,#fff 35%,#b8a9ee 70%,#f5a91a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{background:radial-gradient(45% 50% at 0 0,#2b7de955,transparent),radial-gradient(45% 50% at 100% 0,#e0292e44,transparent),radial-gradient(45% 50% at 100% 100%,#1e9e4a44,transparent),radial-gradient(45% 50% at 0 100%,#f3941944,transparent),radial-gradient(60% 70% at 75% 45%,#5d47b688,transparent),#0a0b11}
+.hero .body{padding-top:40px;min-height:640px}
+.ring{border:0;background:repeating-conic-gradient(#2b7de9 0 3deg,#0000 3deg 9deg,#e0292e 9deg 12deg,#0000 12deg 18deg,#1e9e4a 18deg 21deg,#0000 21deg 27deg,#f39419 27deg 30deg,#0000 30deg 36deg);-webkit-mask:radial-gradient(closest-side,#0000 95%,#000 96%);mask:radial-gradient(closest-side,#0000 95%,#000 96%)}
+.board{width:68%}
+.btn{border-radius:999px;background:linear-gradient(135deg,#d6cafc,#9a86e6 50%,#5d47b6);color:#12141d;box-shadow:0 10px 30px #5d47b688;transition:transform .15s}
+.btn:hover{transform:translateY(-3px)}
+.btn.line{background:#ffffff0d;box-shadow:none}
+.game{border:1px solid #fff3;box-shadow:0 30px 60px #0008;overflow:hidden}
+.sy{background:radial-gradient(120% 80% at 90% 0,#c4b5f8cc,#3e346855 45%,transparent 70%),linear-gradient(165deg,#272a3b,#08090e)}
+.rk{background:radial-gradient(120% 80% at 90% 0,#ffd166cc,#f3941944 45%,transparent 70%),linear-gradient(165deg,#3a2418,#08090e);color:#fff}
+.rk .btn{background:var(--gold);color:var(--night)}
+.art{align-self:stretch;height:300px;display:grid;place-items:center}
+.art img{max-width:100%;max-height:290px;filter:drop-shadow(0 20px 25px #000b);transform:rotate(-5deg);transition:transform .4s}
+.game:hover .art img{transform:rotate(0) scale(1.04)}
+.story{background:linear-gradient(170deg,#262a3b,#12141d);color:#fff}
+.path{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;margin-top:30px;counter-reset:s}
+.path li{counter-increment:s;border-top:4px solid var(--c,#2b7de9);padding-top:18px}
+.path li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;margin:-40px 0 16px;border-radius:50%;background:var(--c,#2b7de9);font-weight:900}
+.path li:nth-child(2){--c:#e0292e}.path li:nth-child(3){--c:#1e9e4a}.path li:nth-child(4){--c:#f39419}
+.path h4{font-size:19px;margin-bottom:8px}.path p{font-size:15px}
+.next{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.next li{padding:28px 22px;border:1px solid #b8a9ee55;border-radius:18px;background:linear-gradient(160deg,#272a3b,#0d0e16);font-weight:800}
+.belief{background:linear-gradient(100deg,#08090e,#5d47b6 50%,#08090e)}
+.menu{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.burger{display:none}
+@media(max-width:900px){
+.burger{display:grid;gap:5px;padding:12px 10px}
+.burger i{width:26px;height:3px;border-radius:2px;background:#fff}
+.menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:14px;border-radius:20px;background:#12141df2;border:1px solid #b8a9ee55}
+.menu.open{display:flex}
+.menu>*{text-align:center;padding:11px}
+.hero .body{min-height:0;padding-top:10px}
+.stage{order:-1;width:min(100%,360px);margin:auto}
+.pieces{display:none}
+}
+.page{min-height:70vh}
+.page[hidden],.sub main>section:not(.page),.sub .hero .body{display:none}
+.cards{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:30px}
+.cards li{padding:28px;border-radius:20px;border:1px solid #b8a9ee55;border-top:4px solid #2b7de9;background:linear-gradient(160deg,#272a3b,#0d0e16)}
+.cards li:nth-child(2){border-top-color:#e0292e}.cards li:nth-child(3){border-top-color:#1e9e4a}.cards li:nth-child(4){border-top-color:#f39419}
+.cards h3{font-size:19px;margin-bottom:10px}
+.menu{gap:16px}.menu a,.menu button{font-size:14px}
+.menu .support{background:var(--gold);color:var(--night);font-weight:800;padding:8px 18px;border-radius:12px}
+nav.wrap{max-width:1280px}
+@media(max-width:1180px){
+.burger{display:grid;gap:5px;padding:12px 10px;background:none;border:0}
+.burger i{width:26px;height:3px;background:#fff}
+.menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:14px;border-radius:20px;background:#12141df2}
+.menu.open{display:flex}.menu>*{text-align:center;padding:11px}
+}
+.brand{display:flex;align-items:center;gap:10px}.brand img{height:44px;width:auto}
+.board{display:grid}
+.board img{grid-area:1/1;align-self:center;opacity:0;transform:scale(.85);transition:opacity 1.2s,transform 1.2s}
+.board img.on{opacity:1;transform:none}
+.tale{max-width:780px}.tale h3{font-size:24px;line-height:1.3;margin:44px 0 16px}
+.tale .lead{font-size:21px;font-weight:800;color:var(--gold)}
+.tale blockquote{margin:28px 0;padding:8px 0 8px 22px;border-left:5px solid #e0292e;font-size:32px;font-weight:900}
+.tale ul{margin:0 0 22px 22px}.tale li{margin-bottom:8px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid #fff3}
+.foot .privacy{padding:10px 20px;border:1px solid #b8a9ee;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+.foot .privacy:hover{background:#b8a9ee;color:#12141d}
+.fat{background:#0a0b11;border-top:4px solid;border-image:linear-gradient(90deg,#2b7de9 25%,#e0292e 0 50%,#1e9e4a 0 75%,#f39419 0) 1;padding:56px 0 24px;font-size:15px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:center;padding:34px;border-radius:24px;border:1px solid #b8a9ee55;background:linear-gradient(120deg,#5d47b6,#262a3b)}
+.news h2{font-size:28px;margin-bottom:8px}.news label{font-weight:600}
+.news form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.news input{flex:1;min-width:190px;padding:14px 20px;border-radius:999px;border:0;font:inherit}
+.news .btn{border:0;margin:0;cursor:pointer;font:800 15px Montserrat,system-ui,sans-serif}
+#msg{font-size:13px;margin-top:10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;padding:46px 0}
+.cols b{font-size:19px}.cols h4{color:var(--lav);margin-bottom:10px}
+.cols a,.cols span{display:block;padding:4px 0;text-decoration:none;overflow-wrap:anywhere}.cols a:hover{color:var(--gold)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #fff2;padding-top:22px;font-size:13px}
+
+.doc .w{max-width:780px;margin:auto;padding:24px 22px}
+.doc a{color:#b8a9ee;overflow-wrap:anywhere}
+.doc h1{font-size:40px;line-height:1.2}
+.doc h2{font-size:22px;margin-top:40px;padding-top:20px;border-top:1px solid #fff3}
+.doc h3{font-size:17px}
+.doc li{margin-bottom:5px}
+.doc h2{font-size:22px;margin-top:40px;padding-top:20px;border-top:1px solid #fff3}.doc h3{font-size:17px;font-family:inherit;margin:18px 0 8px}.doc p{margin-bottom:12px}.doc ul{margin:0 0 14px 22px}.doc h1{margin-bottom:16px}
+.bar{background:#0a0b11}.doc h1{max-width:none}.bar nav{padding-top:14px;padding-bottom:14px}.base{align-items:center}.socials,.legal{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.socials a{padding:8px 16px;border-radius:999px;border:1px solid var(--c);text-decoration:none;font-weight:600}.socials a:hover{background:var(--c)}
+.legal{gap:20px}.base small{width:100%;opacity:.75}
+.socials a{display:grid;place-items:center;width:44px;height:44px;padding:0;color:#fff}.socials svg{width:22px;height:22px}
+</style></head><body>
+<header class="bar"><nav class="wrap"><b class="brand" onclick="location.href='index.html'" style="cursor:pointer"><img src="logo.png" alt="" onerror="this.remove()">Sycoard Games</b><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="index.html#games">Our Games</a><button class="soon" data-t="Online Play">Online Play</button><a href="tournaments.html">Tournaments</a><a href="index.html#shop">Shop</a><a href="index.html#news">News &amp; Events</a><a href="index.html#partners">Partnerships</a><a href="index.html#about">About Us</a><a href="contact.html">Contact</a><a class="support" href="support.html">Support</a></div></nav></header>
+<div class="doc"><main class="wrap" style="max-width:824px;padding-top:30px;padding-bottom:60px">
+<h1>Privacy Policy</h1>
+<p>Effective date: 5 January 2027. Last updated: 5 January 2027.</p>
+<h2>1. Introduction</h2>
+<p>Sycoard Games respects the privacy of its website visitors, customers, players, partners, sponsors and other individuals who interact with our services.</p>
+<p>This Privacy Policy explains how Sycoard Games collects, uses, stores, protects, shares and manages personal information when you visit our website, purchase our products, participate in our tournaments, register for our services or interact with our digital game platforms.</p>
+<p>Our commitment is to handle personal information responsibly, transparently and in accordance with applicable data protection and privacy laws, including the Data Protection and Privacy Act, 2019 of Uganda.</p>
+<p>By using our website or services, you acknowledge that you have read this Privacy Policy.</p>
+<h2>2. About Sycoard Games</h2>
+<p>Sycoard Games is an original games development and publishing company based in Uganda, focused on creating, developing, promoting, publishing and distributing original games for educational, recreational and competitive purposes.</p>
+<p>Our activities may include:</p>
+<ul>
+<li>Development and sales of physical board games.</li>
+<li>Digital adaptations of original games.</li>
+<li>Online and multiplayer gaming services.</li>
+<li>Player registration and account management.</li>
+<li>Gaming subscriptions and virtual purchases.</li>
+<li>Tournaments and competitive gaming events.</li>
+<li>Licensing and partnerships.</li>
+<li>Sponsorships, donations and other support initiatives.</li>
+</ul>
+<p>This Privacy Policy applies to our websites and relevant services operated under the Sycoard Games brand.</p>
+<h2>3. Information We Collect</h2>
+<p>Depending on how you interact with us, we may collect the following information.</p>
+<h3>3.1 Personal information</h3>
+<ul>
+<li>Full name.</li>
+<li>Email address.</li>
+<li>Telephone number.</li>
+<li>Country and general location.</li>
+<li>Username or player identification.</li>
+<li>Other information voluntarily provided through our website.</li>
+</ul>
+<h3>3.2 Account and gaming information</h3>
+<p>For users of our digital games, we may collect:</p>
+<ul>
+<li>Account registration details.</li>
+<li>Login and authentication information.</li>
+<li>Game progress and gameplay history.</li>
+<li>Player rankings and scores.</li>
+<li>Tournament and participation records.</li>
+<li>Subscription status.</li>
+<li>Virtual coins, hints and other purchased digital features.</li>
+</ul>
+<h3>3.3 Payment information</h3>
+<p>When you purchase our products, subscriptions or digital services, payment information may be processed through authorized third-party payment providers.</p>
+<p>Depending on the payment method, we may receive transaction references, payment confirmation, purchase history and other necessary transaction details.</p>
+<p>Sycoard Games does not intend to store complete payment card details on its own systems.</p>
+<h3>3.4 Website and technical information</h3>
+<p>We may automatically collect certain technical information, including:</p>
+<ul>
+<li>IP address.</li>
+<li>Browser type and device information.</li>
+<li>Operating system.</li>
+<li>Website usage and browsing activity.</li>
+<li>Cookies and similar technologies.</li>
+<li>Access dates and website interaction records.</li>
+</ul>
+<h2>4. How We Use Your Information</h2>
+<p>Sycoard Games may use collected information to:</p>
+<ul>
+<li>Provide and improve our website and services.</li>
+<li>Register and manage customer and player accounts.</li>
+<li>Deliver digital and physical gaming products.</li>
+<li>Process subscriptions and purchases.</li>
+<li>Maintain player rankings and tournament results.</li>
+<li>Provide customer support.</li>
+<li>Communicate important service updates.</li>
+<li>Prevent fraud, cheating and unauthorized access.</li>
+<li>Improve gameplay experiences and website performance.</li>
+<li>Communicate partnership, sponsorship and licensing opportunities.</li>
+<li>Send promotional information where legally permitted and subject to applicable consent requirements.</li>
+<li>Meet legal, regulatory and accounting obligations.</li>
+</ul>
+<p>We only use personal information for legitimate and relevant purposes.</p>
+<h2>5. Cookies and Website Tracking</h2>
+<p>Our website may use cookies and similar technologies to improve browsing experiences and website functionality. Cookies may help us:</p>
+<ul>
+<li>Remember website preferences.</li>
+<li>Maintain website security.</li>
+<li>Understand visitor activity.</li>
+<li>Improve website performance.</li>
+<li>Analyze website traffic.</li>
+</ul>
+<p>You may manage or disable cookies through your browser settings. However, disabling certain cookies may affect some website features.</p>
+<p>Where required by applicable law, we will obtain consent before using non-essential cookies.</p>
+<h2>6. Sharing of Personal Information</h2>
+<p>Sycoard Games does not sell or rent users’ personal information to third parties. However, we may share necessary information with the following trusted third parties:</p>
+<ul>
+<li>Payment processing providers.</li>
+<li>Website hosting and technical service providers.</li>
+<li>Digital game development and maintenance partners.</li>
+<li>Customer support service providers.</li>
+<li>Tournament and event organizers.</li>
+<li>Professional advisers and auditors.</li>
+<li>Government authorities where legally required.</li>
+</ul>
+<p>Such parties should only access information necessary to perform their authorized services and must handle it appropriately.</p>
+<h2>7. Digital Games, Subscriptions and Virtual Purchases</h2>
+<p>Users who access digital adaptations of Sycoard Games products, including Sycoard and Rankco, may provide information necessary for account registration, gameplay and purchases. We may process information relating to:</p>
+<ul>
+<li>Player accounts.</li>
+<li>Online multiplayer activities.</li>
+<li>Subscription packages.</li>
+<li>Virtual coins and hints.</li>
+<li>Purchases and transaction records.</li>
+<li>Tournament participation.</li>
+<li>Rankings and competitive achievements.</li>
+</ul>
+<p>Virtual coins, hints and other digital features are subject to the applicable game-specific terms and conditions.</p>
+<p>Payment information may be handled by third-party payment providers. Their own privacy policies may also apply.</p>
+<h2>8. Children’s Privacy</h2>
+<p>Sycoard Games recognizes the importance of protecting children’s personal information.</p>
+<p>Some of our games are designed for younger audiences, including children aged eight years and above.</p>
+<p>Where our services involve children, we encourage parents, guardians and educational institutions to supervise children’s use of our platforms.</p>
+<p>We do not knowingly collect children’s personal information beyond what is reasonably necessary for our services and permitted by applicable law.</p>
+<p>Where parental or guardian consent is required, we will take appropriate steps to obtain it.</p>
+<p>Parents and guardians may contact us regarding the personal information of children under their care.</p>
+<h2>9. Data Security</h2>
+<p>Sycoard Games takes reasonable technical and organizational measures to protect personal information against:</p>
+<ul>
+<li>Unauthorized access.</li>
+<li>Loss or destruction.</li>
+<li>Misuse or alteration.</li>
+<li>Unauthorized disclosure.</li>
+<li>Fraudulent activities.</li>
+</ul>
+<p>Although we work to protect information, no internet-based platform or electronic storage system can guarantee absolute security.</p>
+<p>Users are encouraged to maintain strong passwords and protect their account credentials.</p>
+<h2>10. Data Retention</h2>
+<p>We retain personal information only for as long as reasonably necessary to fulfill the purposes for which it was collected, including:</p>
+<ul>
+<li>Providing our services.</li>
+<li>Maintaining player accounts.</li>
+<li>Processing transactions.</li>
+<li>Resolving disputes.</li>
+<li>Meeting legal and regulatory requirements.</li>
+<li>Protecting our legitimate business interests.</li>
+</ul>
+<p>When information is no longer required, we will take reasonable steps to securely delete, destroy or anonymize it, subject to applicable legal obligations.</p>
+<h2>11. International Data Transfers</h2>
+<p>Some of our website hosting, payment processing and digital service providers may operate outside Uganda.</p>
+<p>Where personal information is transferred or processed internationally, Sycoard Games will take appropriate steps to ensure that such processing complies with the applicable data protection requirements.</p>
+<h2>12. Your Privacy Rights</h2>
+<p>Subject to applicable laws, users may have the right to:</p>
+<ul>
+<li>Request access to their personal information.</li>
+<li>Request correction of inaccurate information.</li>
+<li>Request deletion of personal information where legally permissible.</li>
+<li>Object to certain forms of processing of personal information.</li>
+<li>Withdraw consent where processing is based on consent.</li>
+<li>Request information about how their personal information is used.</li>
+<li>Lodge a complaint with the relevant data protection authority.</li>
+</ul>
+<p>Requests concerning personal information may be submitted using the contact details below. We may need to verify your identity before processing certain requests.</p>
+<h2>13. Third-Party Websites and Services</h2>
+<p>Our website may contain links to third parties, payment platforms, social media platforms and other external services.</p>
+<p>Sycoard Games does not control the privacy practices of these external platforms. Users are encouraged to review the privacy policies of third-party services before providing personal information.</p>
+<h2>14. Marketing and Communications</h2>
+<p>We may use contact information to communicate information about:</p>
+<ul>
+<li>New game releases.</li>
+<li>Gaming events and tournaments.</li>
+<li>Special offers and promotions.</li>
+<li>Educational gaming programs.</li>
+<li>Partnership and licensing opportunities.</li>
+<li>Sycoard Games announcements.</li>
+</ul>
+<p>Users may opt out of promotional communications at any time by using the unsubscribe option where available or by contacting us directly. Service-related communications may still be sent where necessary.</p>
+<h2>15. Changes to This Privacy Policy</h2>
+<p>Sycoard Games reserves the right to update or modify this Privacy Policy when necessary to reflect changes in our services, business operations, technology or applicable laws.</p>
+<p>Any update will be published on this website with a revised effective date. We encourage users to review this page periodically.</p>
+<h2>16. Contact Information</h2>
+<p>For questions, concerns, complaints or requests relating to this Privacy Policy or the handling of personal information, please contact:</p>
+<ul>
+<li>Sycoard Games, Uganda</li>
+<li>Official support email: <a href="mailto:sycoardgames@gmail.com">sycoardgames@gmail.com</a></li>
+<li>Telephone: <a href="tel:+256758513451">0758513451</a></li>
+<li>Website: <a href="https://www.sycoardgames.com">www.sycoardgames.com</a></li>
+<li>Physical address: Naguru Go-down 1, Swara Road, Nakawa, Kampala.</li>
+</ul>
+<h2>Privacy Commitment</h2>
+<p>Sycoard Games is committed to respecting your privacy, protecting your personal information and maintaining a trustworthy gaming environment.</p>
+<p>© 2027 Sycoard Games. All Rights Reserved.</p></main></div>
+<footer class="fat">
+<div class="wrap">
+<div class="news"><div><h2>Get the next move first</h2><p>New games, tournaments and events from Sycoard Games.</p></div>
+<form id="sub"><label for="em">Email address</label><div><input id="em" name="email" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn">Subscribe</button></div><p id="msg" role="status"></p></form></div>
+<div class="cols">
+<div><b>Sycoard Games</b><p>Creating original games. Connecting the world through play.</p></div>
+<div><h4>Explore</h4><a href="index.html#games">Our Games</a><a href="index.html#shop">Shop</a><a href="index.html#news">News &amp; Events</a></div>
+<div><h4>Company</h4><a href="index.html#about">About Us</a><a href="index.html#partners">Partnerships</a><a href="support.html">Support</a></div>
+<div><h4>Reach us</h4><a href="mailto:sycoardgames@gmail.com">sycoardgames@gmail.com</a><a href="tel:+256758513451">0758513451</a><span>Naguru, Nakawa, Kampala</span></div>
+</div>
+<div class="base"><div class="socials"><a style="--c:#e0292e" href="https://youtube.com/@sycoard" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a><a style="--c:#f39419" href="https://www.instagram.com/p/DfpamE-CNxI/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 2.8h9a4.7 4.7 0 0 1 4.7 4.7v9a4.7 4.7 0 0 1-4.7 4.7h-9a4.7 4.7 0 0 1-4.7-4.7v-9a4.7 4.7 0 0 1 4.7-4.7z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a style="--c:#2b7de9" href="https://www.tiktok.com/@sycoard" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.1 6.1 0 1 0 5.2 6V8.6a7.9 7.9 0 0 0 4.4 1.4V6.8a4.8 4.8 0 0 1-4.4-4.8z"/></svg></a></div><div class="legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a></div><small>© 2027 Sycoard Games. All Rights Reserved.</small></div></div>
+</footer>
+<dialog id="soon" aria-labelledby="t"><h2 id="t"></h2><p>Coming soon. This page is under development.</p><form method="dialog"><button class="btn">Close</button></form></dialog>
+<script>
+const bg=document.querySelector('.burger'),menu=document.getElementById('menu');
+bg.onclick=()=>bg.setAttribute('aria-expanded',menu.classList.toggle('open'));
+document.querySelectorAll('.soon').forEach(b=>b.onclick=()=>{document.getElementById('t').textContent=b.dataset.t;document.getElementById('soon').showModal()});
+</script><script src="forms.js"></script>
+</body></html>
