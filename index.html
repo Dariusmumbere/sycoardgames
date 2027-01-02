@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="logo.png">
-<title>Sycoard Games | Original games created in Uganda</title>
+<title>Sycoard Games | Creating original games. Connecting the world through play.</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Orbitron:wght@900&display=swap" rel="stylesheet">
 <style>
 :root{--night:#12141d;--slate:#262a3b;--lav:#b8a9ee;--deep:#5d47b6;--gold:#f5a91a;--white:#fff}
@@ -113,11 +113,38 @@ nav.wrap{max-width:1280px}
 .board{display:grid}
 .board img{grid-area:1/1;align-self:center;opacity:0;transform:scale(.85);transition:opacity 1.2s,transform 1.2s}
 .board img.on{opacity:1;transform:none}
+.tale{max-width:780px}.tale h3{font-size:24px;line-height:1.3;margin:44px 0 16px}
+.tale .lead{font-size:21px;font-weight:800;color:var(--gold)}
+.tale blockquote{margin:28px 0;padding:8px 0 8px 22px;border-left:5px solid #e0292e;font-size:32px;font-weight:900}
+.tale ul{margin:0 0 22px 22px}.tale li{margin-bottom:8px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid #fff3}
+.foot .privacy{padding:10px 20px;border:1px solid #b8a9ee;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+.foot .privacy:hover{background:#b8a9ee;color:#12141d}
+.fat{background:#0a0b11;border-top:4px solid;border-image:linear-gradient(90deg,#2b7de9 25%,#e0292e 0 50%,#1e9e4a 0 75%,#f39419 0) 1;padding:56px 0 24px;font-size:15px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:center;padding:34px;border-radius:24px;border:1px solid #b8a9ee55;background:linear-gradient(120deg,#5d47b6,#262a3b)}
+.news h2{font-size:28px;margin-bottom:8px}.news label{font-weight:600}
+.news form div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.news input{flex:1;min-width:190px;padding:14px 20px;border-radius:999px;border:0;font:inherit}
+.news .btn{border:0;margin:0;cursor:pointer;font:800 15px Montserrat,system-ui,sans-serif}
+#msg{font-size:13px;margin-top:10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;padding:46px 0}
+.cols b{font-size:19px}.cols h4{color:var(--lav);margin-bottom:10px}
+.cols a,.cols span{display:block;padding:4px 0;text-decoration:none;overflow-wrap:anywhere}.cols a:hover{color:var(--gold)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #fff2;padding-top:22px;font-size:13px}
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px;padding:30px;border-radius:24px;border:1px solid #b8a9ee55;background:#262a3b}
+.cform h3,.cform .full{grid-column:1/-1}.cform h3{font-size:24px}.cform label{font-weight:600;font-size:14px}
+.cform input,.cform select,.cform textarea{display:block;width:100%;margin-top:6px;padding:13px 16px;border:0;border-radius:12px;font:400 16px Montserrat,system-ui,sans-serif}
+.cform .btn{border:0;cursor:pointer;font:800 16px Montserrat,system-ui,sans-serif}
+@media(max-width:640px){.cform{grid-template-columns:1fr;padding:20px}}
+.base{align-items:center}.socials,.legal{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.socials a{padding:8px 16px;border-radius:999px;border:1px solid var(--c);text-decoration:none;font-weight:600}.socials a:hover{background:var(--c)}
+.legal{gap:20px}.base small{width:100%;opacity:.75}
+.socials a{display:grid;place-items:center;width:44px;height:44px;padding:0;color:#fff}.socials svg{width:22px;height:22px}
 </style>
 </head>
 <body>
 <header class="hero">
-  <nav class="wrap"><b class="brand"><img src="logo.png" alt="" onerror="this.remove()">Sycoard Games</b><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="#games">Our Games</a><button class="soon" data-t="Online Play">Online Play</button><button class="soon" data-t="Tournaments">Tournaments</button><a href="#shop">Shop</a><a href="#news">News &amp; Events</a><a href="#partners">Partnerships</a><a href="#about">About Us</a><a href="#contact">Contact</a><a class="support" href="#support">Support</a></div></nav>
+  <nav class="wrap"><b class="brand"><img src="logo.png" alt="" onerror="this.remove()">Sycoard Games</b><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button><div class="menu" id="menu"><a href="#games">Our Games</a><button class="soon" data-t="Online Play">Online Play</button><a href="tournaments.html">Tournaments</a><a href="#shop">Shop</a><a href="#news">News &amp; Events</a><a href="#partners">Partnerships</a><a href="#about">About Us</a><a href="contact.html">Contact</a><a class="support" href="support.html">Support</a></div></nav>
   <div class="wrap body"><div>
     <div class="pieces" aria-hidden="true"><i style="background:#2b7de9"></i><i style="background:#e0292e"></i><i style="background:#1e9e4a"></i><i style="background:#f39419"></i></div>
     <h1>Created in Uganda. Designed for the world.</h1>
@@ -130,9 +157,7 @@ nav.wrap{max-width:1280px}
 <section class="page wrap" id="shop" hidden><h2>Shop</h2><p>Physical editions of our games. Online ordering is coming soon.</p><ul class="cards"><li><h3>Sycoard</h3><p>The two-player strategy board game.</p></li><li><h3>Rankco</h3><p>The family game of luck, strategy and risk.</p></li></ul></section>
 <section class="page wrap" id="news" hidden><h2>News &amp; Events</h2><p>Updates and upcoming events will be posted here.</p><ul class="cards"><li><h3>Updates</h3><p>No updates posted yet.</p></li><li><h3>Upcoming events</h3><p>Dates will be announced here.</p></li></ul></section>
 <section class="page wrap" id="partners" hidden><h2>Partnerships</h2><p>For those who want to work with us or use our services.</p><ul class="cards"><li><h3>Companies</h3><p>Partner with us on publishing, distribution or licensing.</p></li><li><h3>Schools</h3><p>Bring strategy and decision-making games to learners.</p></li><li><h3>Institutions</h3><p>Work with us on programmes and activities built around our games.</p></li></ul></section>
-<section class="page wrap" id="about" hidden><h2>About Us</h2><p>Sycoard Games is a Ugandan initiative that creates and publishes original games.</p><ul class="cards"><li><h3>Our journey</h3><p>From an interest in playing football in the mind, through more than two years of testing, to Sycoard. <a href="#story">Read the story</a>.</p></li><li><h3>Our team</h3><p>Magode Godfrey, Founder.</p></li><li><h3>Our services</h3><p>Game design, publishing, marketing, distribution and licensing.</p></li></ul></section>
-<section class="page wrap" id="contact" hidden><h2>Contact</h2><p>Our email address and telephone number will be published here.</p><ul class="cards"><li><h3>Email</h3><p>Coming soon.</p></li><li><h3>Telephone</h3><p>Coming soon.</p></li><li><h3>Suggestions</h3><p>Tell us how to improve our games.</p></li><li><h3>Submissions</h3><p>Send us your submissions.</p></li><li><h3>Customers</h3><p>Ask about buying our games.</p></li></ul></section>
-<section class="page wrap" id="support" hidden><h2>Support Sycoard Games</h2><p>Help us take original Ugandan games to the world.</p><ul class="cards"><li><h3>Donate</h3><p>Donation details are coming soon.</p></li><li><h3>Sponsor</h3><p>Sponsor our games, events or tournaments. Sponsorship contacts are coming soon.</p></li></ul></section>
+<section class="page wrap" id="about" hidden><h2>About Us</h2><p>Sycoard Games is a Ugandan initiative that creates and publishes original games.</p><ul class="cards"><li><h3>Our journey</h3><p>From an interest in playing football in the mind, through more than two years of testing, to Sycoard. <a href="#story">Read the story</a>.</p></li><li><h3>Our team</h3><p><strong>Magode Godfrey</strong><br>Game designer and founder</p><p style="margin-top:14px"><strong>Darius Mumbere</strong><br>Game developer</p></li><li><h3>Our services</h3><p>Game design, publishing, marketing, distribution and licensing.</p></li></ul></section>
 
 <section id="games" class="wrap">
   <h2>Choose your challenge</h2>
@@ -142,15 +167,31 @@ nav.wrap{max-width:1280px}
   </div>
 </section>
 <section id="story" class="story">
-  <div class="wrap">
-    <h2>It started with football played in the mind</h2>
-    <ol class="path">
-<li><h4>A game in the mind</h4><p>Founder Magode Godfrey’s interest in football, and in playing it mentally, sparked a curiosity about how people decide, anticipate and compete.</p></li>
-<li><h4>Doubt became fuel</h4><p>With no abundant resources, connections or ready-made team, and told he could not achieve much, he kept going.</p></li>
-<li><h4>Two years of testing</h4><p>He learned, experimented, designed, tested and refined for more than two years.</p></li>
-<li><h4>Sycoard takes shape</h4><p>The first original game became the foundation of a Ugandan games company.</p></li>
-</ol>
-  </div>
+<div class="wrap tale">
+<h2>The story behind Sycoard Games</h2>
+<p class="lead">Born from a vision. Built through resilience. Driven by innovation.</p>
+<p>Sycoard Games did not begin in a corporate office with investors, a development team or financial backing. It began with something much simpler, yet much more powerful: a vision, a challenge and the determination to make something extraordinary.</p>
+<p>What started as an idea was a dream of creating a different kind of strategy game, one that would challenge the mind, inspire intelligent competition and give players a new way to experience the beauty of strategic thinking.</p>
+<p>But not everyone believed in the vision. At one point, someone said words that would become an unexpected turning point:</p>
+<blockquote>“You can’t do anything.”</blockquote>
+<p>Rather than allowing those words to become a limitation, Magode Godfrey chose to turn them into motivation. What was once just an idea became a personal mission: to create something meaningful, something original and something that stands on its own.</p>
+<p>There was no investor to call upon, no team to rely on and no financial support waiting in the background. There was simply belief, determination and a willingness to keep going.</p>
+<p>For more than two years, through challenges, learning experiences and countless hours of dedication, Magode Godfrey worked independently to bring his first original game, Sycoard, to life.</p>
+<p>It was never just about creating a board game. It was about proving that creativity, determination and structured thinking could turn an ordinary idea of playing football mentally into something extraordinary.</p>
+<h3>More than a game: a reflection of a vision</h3>
+<p>Sycoard represents more than entertainment. It carries the very principles upon which its creation was built.</p>
+<p>It is a game of control rather than elimination, of intelligence rather than haste. Every move is an opportunity to think, calculate, anticipate and make meaningful decisions.</p>
+<p>In many ways, the philosophy of Sycoard reflects the journey of its founder: progress through patience, strength through resilience and success through thoughtful decisions.</p>
+<h3>Our vision goes beyond the board</h3>
+<p>Today, Sycoard Games stands as a growing Ugandan original game development and publishing initiative, driven by the ambition to create original games, develop meaningful play experiences and introduce innovative African game ideas to the world.</p>
+<p>Our journey is a reminder that great ideas can emerge from anywhere. Innovation is not reserved for those with the greatest resources, and creativity should never be limited by where someone comes from.</p>
+<p>We believe that Africa has the talent, imagination and intellectual potential to create games that can inspire, educate and compete on the global stage.</p>
+<p>We are not simply creating games. We are building ideas, experiences and intellectual creations that deserve a place in the world.</p>
+<h3>From Uganda to the world</h3>
+<p>Sycoard Games is built on a simple but powerful belief:</p>
+<ul><li>Great visions deserve the courage to be pursued.</li><li>Original ideas deserve the opportunity to grow.</li><li>Innovation can begin with very little and become something meaningful.</li><li>African creativity deserves global recognition.</li></ul>
+<p>This is more than our beginning. It is the foundation of everything we aspire to become.</p>
+</div>
 </section>
 <section id="future" class="wrap">
   <h2>Beyond the board</h2>
@@ -161,9 +202,21 @@ nav.wrap{max-width:1280px}
   <div class="wrap"><h2>Africa can be a source of the world’s games</h2><p>Not only a market for games made elsewhere, but a home of original ideas and globally competitive play.</p></div>
 </section>
 </main>
-<footer class="wrap">Sycoard Games. Creating original games in Uganda for the global market.</footer>
+<footer class="fat">
+<div class="wrap">
+<div class="news"><div><h2>Get the next move first</h2><p>New games, tournaments and events from Sycoard Games.</p></div>
+<form id="sub"><label for="em">Email address</label><div><input id="em" name="email" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn">Subscribe</button></div><p id="msg" role="status"></p></form></div>
+<div class="cols">
+<div><b>Sycoard Games</b><p>Creating original games. Connecting the world through play.</p></div>
+<div><h4>Explore</h4><a href="#games">Our Games</a><a href="#shop">Shop</a><a href="#news">News &amp; Events</a></div>
+<div><h4>Company</h4><a href="#about">About Us</a><a href="#partners">Partnerships</a><a href="support.html">Support</a></div>
+<div><h4>Reach us</h4><a href="mailto:sycoardgames@gmail.com">sycoardgames@gmail.com</a><a href="tel:+256758513451">0758513451</a><span>Naguru, Nakawa, Kampala</span></div>
+</div>
+<div class="base"><div class="socials"><a style="--c:#e0292e" href="https://youtube.com/@sycoard" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a><a style="--c:#f39419" href="https://www.instagram.com/p/DfpamE-CNxI/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 2.8h9a4.7 4.7 0 0 1 4.7 4.7v9a4.7 4.7 0 0 1-4.7 4.7h-9a4.7 4.7 0 0 1-4.7-4.7v-9a4.7 4.7 0 0 1 4.7-4.7z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a style="--c:#2b7de9" href="https://www.tiktok.com/@sycoard" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.1 6.1 0 1 0 5.2 6V8.6a7.9 7.9 0 0 0 4.4 1.4V6.8a4.8 4.8 0 0 1-4.4-4.8z"/></svg></a></div><div class="legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a></div><small>© 2027 Sycoard Games. All Rights Reserved.</small></div></div>
+</footer>
 <dialog id="soon" aria-labelledby="t"><h2 id="t"></h2><p>Coming soon. This page is under development.</p><form method="dialog"><button class="btn">Close</button></form></dialog>
 <script>
+if(location.hash==='#contact')location.replace('contact.html');
 document.getElementById('rkart').src=document.querySelector('.board img').src;
 const bg=document.querySelector('.burger'),menu=document.getElementById('menu');
 const setMenu=o=>{menu.classList.toggle('open',o);bg.setAttribute('aria-expanded',o)};
@@ -176,5 +229,6 @@ document.querySelectorAll('.soon').forEach(b=>b.onclick=()=>{document.getElement
 const show=()=>{const h=location.hash.slice(1);let on=false;document.querySelectorAll('.page').forEach(e=>{e.hidden=e.id!==h;if(!e.hidden)on=true});document.body.classList.toggle('sub',on);if(on)setTimeout(()=>scrollTo(0,0),50);else if(h)document.getElementById(h)?.scrollIntoView()};
 addEventListener('hashchange',show);show();
 </script>
+<script src="forms.js"></script>
 </body>
 </html>
